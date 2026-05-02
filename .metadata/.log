@@ -1,0 +1,1252 @@
+!SESSION 2026-05-02 18:19:54.668 -----------------------------------------------
+eclipse.buildId=4.38.0.202512052019
+java.version=25.0.1
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=en_IN
+Framework arguments:  -javaagent:lombok.jar -product org.springframework.boot.ide.branding.springtools
+Command-line arguments:  -os win32 -ws win32 -arch x86_64 -javaagent:lombok.jar -product org.springframework.boot.ide.branding.springtools -data D:\2400033102_Endsemlab
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-02 18:19:57.317
+!MESSAGE Activated before the state location was initialized. Retry after the state location is initialized.
+
+!ENTRY ch.qos.logback.classic 1 0 2026-05-02 18:19:58.486
+!MESSAGE Logback config file: D:\2400033102_Endsemlab\.metadata\.plugins\org.eclipse.m2e.logback\logback.2.7.101.20251017-1242.xml
+
+!ENTRY org.eclipse.ui 2 0 2026-05-02 18:19:58.854
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-05-02 18:19:58.854
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.ui 2 0 2026-05-02 18:19:59.258
+!MESSAGE Warnings while parsing the commands from the 'org.eclipse.ui.commands' and 'org.eclipse.ui.actionDefinitions' extension points.
+!SUBENTRY 1 org.eclipse.ui 2 0 2026-05-02 18:19:59.258
+!MESSAGE Commands should really have a category: plug-in='org.springframework.tooling.boot.ls', id='spring.initializr.addStarters', categoryId='org.eclipse.lsp4e.commandCategory'
+
+!ENTRY org.eclipse.egit.ui 2 0 2026-05-02 18:20:05.459
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\dhanu'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY org.eclipse.ui.workbench 4 0 2026-05-02 18:20:06.016
+!MESSAGE Failed to obtain 'WinDefend' service state
+!STACK 0
+java.io.IOException: Process timed-out and it was attempted to forcefully terminate it
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runProcess(WindowsDefenderConfigurator.java:395)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runPowershell(WindowsDefenderConfigurator.java:369)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.isWindowsDefenderServiceRunning(WindowsDefenderConfigurator.java:302)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.runExclusionCheck(WindowsDefenderConfigurator.java:159)
+	at org.eclipse.ui.internal.WindowsDefenderConfigurator.lambda$0(WindowsDefenderConfigurator.java:106)
+	at org.eclipse.core.runtime.jobs.Job$2.run(Job.java:187)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:08.671
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:08.672
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:08.673
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:08.675
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:10.341
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:10.361
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:11.096
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:11.097
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:11.098
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:21:11.099
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:09.743
+!MESSAGE 18:22:09.737 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.CompletionServerCapabilityRegistration - Registering Dynamic Completion Capabality
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:09.759
+!MESSAGE 18:22:09.758 [Simple-Language-Server main thread] INFO  o.s.i.v.b.jdt.ls.JdtLsProjectCache - INIT CLASSPATH LISTENER enableClasspath=true
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:09.889
+!MESSAGE 18:22:09.883 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - update settings of spring indexer - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:09.909
+!MESSAGE 18:22:09.906 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:09.912
+!MESSAGE 18:22:09.910 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.BootJavaLanguageServerComponents - update live process tracker settings - start
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:09.954
+!MESSAGE 18:22:09.918 [Simple-Language-Server main thread] INFO  o.s.i.v.b.j.l.v.SpringProcessConnectorRemote - updating settings for remote processses to track - done
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:15.601
+!MESSAGE 18:22:15.239 [pool-3-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - hover computation done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:17.670
+!MESSAGE 18:22:15.605 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 5ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:19.834
+!MESSAGE 18:22:17.673 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 3ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:19.912
+!MESSAGE 18:22:19.909 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - completion request arrived: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/pom.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:24.634
+!MESSAGE 18:22:20.029 [pool-3-thread-2] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - hover computation done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:25.360
+!MESSAGE 18:22:25.359 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 7
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:31.012
+!MESSAGE 18:22:31.011 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 8
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:31.466
+!MESSAGE 18:22:31.465 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 9
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:31.909
+!MESSAGE 18:22:31.907 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/pom.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:36.456
+!MESSAGE 18:22:32.338 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:38.580
+!MESSAGE 18:22:38.578 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/pom.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:22:42.090
+!MESSAGE 18:22:40.501 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/pom.xml
+
+!ENTRY org.eclipse.m2e.logback.appender 4 0 2026-05-02 18:23:02.048
+!MESSAGE Could not read pom.xml
+!STACK 1
+org.eclipse.core.runtime.CoreException: Could not read pom.xml
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:245)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:596)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:496)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:370)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:322)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1109)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:299)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:355)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:449)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:452)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:564)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:512)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:594)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:208)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:309)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.apache.maven.model.io.ModelParseException: end tag not allowed in epilog but got / (position: END_TAG seen ...</dependencies>\r\n\r\n</project>\r\n</... @31:3) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	... 24 more
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: end tag not allowed in epilog but got / (position: END_TAG seen ...</dependencies>\r\n\r\n</project>\r\n</... @31:3) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseEpilog(MXParser.java:1608)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1421)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1133)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:645)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:672)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 more
+!SUBENTRY 1 org.eclipse.m2e.core 4 0 2026-05-02 18:23:02.048
+!MESSAGE Could not read pom.xml
+!STACK 0
+org.apache.maven.model.io.ModelParseException: end tag not allowed in epilog but got / (position: END_TAG seen ...</dependencies>\r\n\r\n</project>\r\n</... @31:3) 
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:96)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:74)
+	at org.eclipse.m2e.core.internal.IMavenToolbox.readModel(IMavenToolbox.java:243)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refreshPhase2(ProjectRegistryManager.java:596)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:496)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:370)
+	at org.eclipse.m2e.core.internal.project.registry.ProjectRegistryManager.refresh(ProjectRegistryManager.java:322)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.getProjectFacade(MavenBuilder.java:146)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.lambda$0(MavenBuilder.java:84)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.executeBare(MavenExecutionContext.java:462)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:342)
+	at org.eclipse.m2e.core.internal.embedder.MavenExecutionContext.execute(MavenExecutionContext.java:281)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder$BuildMethod.execute(MavenBuilder.java:83)
+	at org.eclipse.m2e.core.internal.builder.MavenBuilder.build(MavenBuilder.java:192)
+	at org.eclipse.core.internal.events.BuildManager$2.run(BuildManager.java:1109)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:299)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:355)
+	at org.eclipse.core.internal.events.BuildManager$1.run(BuildManager.java:449)
+	at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	at org.eclipse.core.internal.events.BuildManager.basicBuild(BuildManager.java:452)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:564)
+	at org.eclipse.core.internal.events.BuildManager.basicBuildLoop(BuildManager.java:512)
+	at org.eclipse.core.internal.events.BuildManager.build(BuildManager.java:594)
+	at org.eclipse.core.internal.events.AutoBuildJob.doBuild(AutoBuildJob.java:208)
+	at org.eclipse.core.internal.events.AutoBuildJob.run(AutoBuildJob.java:309)
+	at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
+Caused by: org.codehaus.plexus.util.xml.pull.XmlPullParserException: end tag not allowed in epilog but got / (position: END_TAG seen ...</dependencies>\r\n\r\n</project>\r\n</... @31:3) 
+	at org.codehaus.plexus.util.xml.pull.MXParser.parseEpilog(MXParser.java:1608)
+	at org.codehaus.plexus.util.xml.pull.MXParser.nextImpl(MXParser.java:1421)
+	at org.codehaus.plexus.util.xml.pull.MXParser.next(MXParser.java:1133)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:645)
+	at org.apache.maven.model.io.xpp3.MavenXpp3Reader.read(MavenXpp3Reader.java:672)
+	at org.apache.maven.model.io.DefaultModelReader.read(DefaultModelReader.java:93)
+	... 26 more
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:23:10.191
+!MESSAGE 18:23:09.463 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/pom.xml
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:12.776
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:12.784
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:13.052
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:13.053
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:13.054
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:13.054
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:23:13.167
+!MESSAGE 18:23:13.162 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - project changed event: HibernateHQLDemo
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:23:13.176
+!MESSAGE 18:23:13.170 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/META-INF/maven/com.klef.fsad/HibernateHQLDemo/pom.properties
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:14.140
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:14.145
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:14.159
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:14.160
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:14.160
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:23:14.161
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:23:14.175
+!MESSAGE 18:23:14.174 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/META-INF/maven/com.klef.fsad/HibernateHQLDemo/pom.properties]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:25:10.538
+!MESSAGE 18:23:16.387 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/pom.xml
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:25:10.699
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:25:10.714
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:25:10.717
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:25:10.717
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:25:10.719
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:25:10.720
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.jface 2 0 2026-05-02 18:25:11.289
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2026-05-02 18:25:11.289
+!MESSAGE A conflict occurred for CTRL+SHIFT+T:
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.jdt.ui.navigate.open.type,Open Type,
+		Open a type in a Java editor,
+		Category(org.eclipse.ui.category.navigate,Navigate,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.jdt.ui.navigate.open.type"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(CTRL+SHIFT+T,
+	ParameterizedCommand(Command(org.eclipse.lsp4e.symbolInWorkspace,Go to Symbol in Workspace,
+		,
+		Category(org.eclipse.lsp4e.category,Language Servers,null,true),
+		WorkbenchHandlerServiceHandler("org.eclipse.lsp4e.symbolInWorkspace"),
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:25:15.325
+!MESSAGE 18:25:10.730 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file created event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/hibernate.cfg.xml]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:25:54.399
+!MESSAGE 18:25:54.397 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:26:06.007
+!MESSAGE 18:26:06.006 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:26:10.254
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:26:10.266
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:26:10.268
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:26:10.270
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:26:10.271
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:26:10.272
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:31.677
+!MESSAGE 18:26:10.286 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/hibernate.cfg.xml]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:27:31.898
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:27:31.911
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:27:31.918
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:27:31.920
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:27:31.923
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:27:31.925
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:31.961
+!MESSAGE 18:27:31.959 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/hibernate.cfg.xml]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:32.484
+!MESSAGE 18:27:32.483 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 1
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:32.514
+!MESSAGE 18:27:32.514 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:32.991
+!MESSAGE 18:27:32.991 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:34.197
+!MESSAGE 18:27:34.196 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:47.378
+!MESSAGE 18:27:34.209 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:47.736
+!MESSAGE 18:27:47.734 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 3
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:48.392
+!MESSAGE 18:27:48.238 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:50.881
+!MESSAGE 18:27:48.414 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:50.882
+!MESSAGE 18:27:50.879 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:52.478
+!MESSAGE 18:27:51.383 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:52.982
+!MESSAGE 18:27:52.981 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:55.112
+!MESSAGE 18:27:53.004 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:57.405
+!MESSAGE 18:27:56.984 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:57.752
+!MESSAGE 18:27:57.751 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 8
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:57.974
+!MESSAGE 18:27:57.972 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:58.150
+!MESSAGE 18:27:58.149 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:58.314
+!MESSAGE 18:27:58.313 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:58.819
+!MESSAGE 18:27:58.816 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.011
+!MESSAGE p(LocalCache.java:3467)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.013
+!MESSAGE 	at com.google.common.cache.LocalCache$Segment.postWriteCleanup(LocalCache.java:3443)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.013
+!MESSAGE 	at com.google.common.cache.LocalCache$Segment.remove(LocalCache.java:3077)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.014
+!MESSAGE 	at com.google.common.cache.LocalCache.remove(LocalCache.java:4251)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.015
+!MESSAGE 	at com.google.common.cache.LocalCache$LocalManualCache.invalidate(LocalCache.java:4891)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.016
+!MESSAGE 	at org.springframework.ide.vscode.boot.java.utils.CompilationUnitCache.invalidateCuForJavaFile(CompilationUnitCache.java:383)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.017
+!MESSAGE 	at org.springframework.ide.vscode.boot.java.utils.CompilationUnitCache.lambda$new$0(CompilationUnitCache.java:130)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.018
+!MESSAGE 	at org.springframework.ide.vscode.commons.languageserver.util.ListenerList.fire(ListenerList.java:29)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.018
+!MESSAGE 	at org.springframework.ide.vscode.commons.languageserver.util.SimpleTextDocumentService.didChange(SimpleTextDocumentService.java:210)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.019
+!MESSAGE 	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.019
+!MESSAGE 	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.020
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$null$0(GenericEndpoint.java:65)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.020
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:152)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.021
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:220)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.021
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:187)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.022
+!MESSAGE 	at org.springframework.ide.vscode.commons.languageserver.util.ParentProcessWatcher.lambda$apply$0(ParentProcessWatcher.java:129)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.022
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:194)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.022
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:94)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.023
+!MESSAGE 	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:113)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.023
+!MESSAGE 	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.024
+!MESSAGE 	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.025
+!MESSAGE 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.026
+!MESSAGE 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.027
+!MESSAGE 	at java.base/java.lang.Thread.run(Thread.java:1474)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.028
+!MESSAGE Caused by: java.util.concurrent.CancellationException: null
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.028
+!MESSAGE 	at java.base/java.util.concurrent.CompletableFuture.cancel(CompletableFuture.java:2552)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.029
+!MESSAGE 	... 26 common frames omitted
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.229
+!MESSAGE 18:27:59.228 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 14
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:27:59.798
+!MESSAGE 18:27:59.696 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:00.478
+!MESSAGE 18:28:00.162 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:00.497
+!MESSAGE 18:28:00.496 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:04.836
+!MESSAGE 18:28:04.836 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:09.830
+!MESSAGE 18:28:05.338 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:09.831
+!MESSAGE 18:28:09.828 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:10.023
+!MESSAGE 18:28:10.022 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 20
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:10.392
+!MESSAGE 18:28:10.391 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 21
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:10.896
+!MESSAGE 18:28:10.895 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:11.284
+!MESSAGE 18:28:10.919 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:11.284
+!MESSAGE 18:28:11.075 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:11.619
+!MESSAGE 18:28:11.619 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 24
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:11.807
+!MESSAGE 18:28:11.806 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:12.293
+!MESSAGE 18:28:12.124 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:26.945
+!MESSAGE 18:28:12.796 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:26.945
+!MESSAGE 18:28:26.768 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:27.176
+!MESSAGE 18:28:27.175 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 30
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:27.692
+!MESSAGE 18:28:27.678 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:28.019
+!MESSAGE 18:28:28.017 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:28.283
+!MESSAGE 18:28:28.282 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:28.805
+!MESSAGE 18:28:28.803 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:29.079
+!MESSAGE 18:28:29.078 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 35
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:29.736
+!MESSAGE 18:28:29.234 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 2ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:40.478
+!MESSAGE 18:28:40.477 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:40.980
+!MESSAGE 18:28:40.980 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:45.754
+!MESSAGE 18:28:41.001 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:45.755
+!MESSAGE 18:28:45.003 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:48.549
+!MESSAGE 18:28:48.548 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 42
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:48.859
+!MESSAGE 18:28:48.785 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:49.559
+!MESSAGE 18:28:49.019 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:49.560
+!MESSAGE 18:28:49.510 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:49.876
+!MESSAGE 18:28:49.750 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:50.149
+!MESSAGE 18:28:50.016 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:50.651
+!MESSAGE 18:28:50.651 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:54.483
+!MESSAGE 18:28:50.661 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:54.484
+!MESSAGE 18:28:54.249 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:28:54.767
+!MESSAGE 18:28:54.753 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:02.283
+!MESSAGE 18:28:54.769 [Reconciler-1] INFO  o.s.i.v.b.j.r.JdtReconciler - reconciling (JDT): file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java done in 16ms
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:02.420
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:02.424
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:02.426
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:02.427
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:02.427
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:02.428
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:02.438
+!MESSAGE 18:29:02.295 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:14.940
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:14.946
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:14.950
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:14.951
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:14.952
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:14.952
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:14.996
+!MESSAGE 18:29:14.967 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file created event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/com/klef/fsad/exam/clientdemo.class]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:15.103
+!MESSAGE 18:29:15.004 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:15.498
+!MESSAGE 18:29:15.497 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:15.503
+!MESSAGE 18:29:15.502 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:23.810
+!MESSAGE 18:29:23.809 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 2
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:24.096
+!MESSAGE 18:29:24.095 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 3
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:24.617
+!MESSAGE 18:29:24.598 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:24.714
+!MESSAGE 18:29:24.713 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:29.469
+!MESSAGE 18:29:29.061 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:32.364
+!MESSAGE 18:29:29.517 [Reconciler-1] INFO  o.s.i.v.b.j.r.JdtReconciler - reconciling (JDT): file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java done in 49ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:32.401
+!MESSAGE 18:29:32.400 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:32.901
+!MESSAGE 18:29:32.901 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:32.944
+!MESSAGE 18:29:32.943 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:35.312
+!MESSAGE 18:29:35.311 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:35.651
+!MESSAGE 18:29:35.428 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:36.194
+!MESSAGE 18:29:36.153 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:39.336
+!MESSAGE 18:29:36.211 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:39.439
+!MESSAGE 18:29:39.438 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 9
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:40.004
+!MESSAGE 18:29:39.940 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:41.819
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:41.829
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:41.833
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:41.834
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:41.835
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:29:41.837
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:41.861
+!MESSAGE 18:29:41.653 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:43.725
+!MESSAGE 18:29:42.396 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:44.415
+!MESSAGE 18:29:43.968 [pool-3-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:44.456
+!MESSAGE 18:29:44.454 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-05-02 18:29:46.535
+!MESSAGE Javadoc unavailable. Failed to obtain it.
+!STACK 0
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:430)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:66)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:46.880
+!MESSAGE 18:29:46.692 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:47.173
+!MESSAGE 18:29:47.172 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:47.445
+!MESSAGE 18:29:47.445 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:48.103
+!MESSAGE 18:29:47.898 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:48.491
+!MESSAGE 18:29:48.489 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 19
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:49.028
+!MESSAGE 18:29:49.027 [Reconciler-1] INFO  o.s.i.v.b.j.r.JdtReconciler - reconciling (JDT): file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java done in 34ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:49.029
+!MESSAGE 18:29:49.027 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.jdt.core.manipulation 4 10001 2026-05-02 18:29:50.068
+!MESSAGE Internal Error
+!STACK 1
+Java Model Exception: Error in Java Model (code 1009): Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+	at org.eclipse.jdt.internal.core.JavadocContents.getTypeDoc(JavadocContents.java:92)
+	at org.eclipse.jdt.internal.core.BinaryType.getAttachedJavadoc(BinaryType.java:1043)
+	at org.eclipse.jdt.core.manipulation.internal.javadoc.CoreJavadocAccess.getHTMLContent(CoreJavadocAccess.java:234)
+	at org.eclipse.jdt.internal.ui.text.javadoc.JavadocContentAccess2.getHTMLContent(JavadocContentAccess2.java:49)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo(JavadocHover.java:794)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.internalGetHoverInfo(JavadocHover.java:712)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo2(JavadocHover.java:704)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.lambda$0(LSJavaHoverProvider.java:64)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+!SUBENTRY 1 org.eclipse.jdt.core 4 1009 2026-05-02 18:29:50.069
+!MESSAGE Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+
+!ENTRY org.eclipse.jdt.core.manipulation 4 10001 2026-05-02 18:29:51.230
+!MESSAGE Internal Error
+!STACK 1
+Java Model Exception: Error in Java Model (code 1009): Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+	at org.eclipse.jdt.internal.core.JavadocContents.getTypeDoc(JavadocContents.java:92)
+	at org.eclipse.jdt.internal.core.BinaryType.getAttachedJavadoc(BinaryType.java:1043)
+	at org.eclipse.jdt.core.manipulation.internal.javadoc.CoreJavadocAccess.getHTMLContent(CoreJavadocAccess.java:234)
+	at org.eclipse.jdt.internal.ui.text.javadoc.JavadocContentAccess2.getHTMLContent(JavadocContentAccess2.java:49)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo(JavadocHover.java:794)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.internalGetHoverInfo(JavadocHover.java:712)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo2(JavadocHover.java:704)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.lambda$0(LSJavaHoverProvider.java:64)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+!SUBENTRY 1 org.eclipse.jdt.core 4 1009 2026-05-02 18:29:51.231
+!MESSAGE Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:51.447
+!MESSAGE 18:29:51.408 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 20
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:51.559
+!MESSAGE 18:29:51.558 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:51.898
+!MESSAGE 18:29:51.897 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 23
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:52.505
+!MESSAGE 18:29:52.505 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 25
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:52.506
+!MESSAGE 18:29:52.505 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:52.960
+!MESSAGE 18:29:52.959 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 27
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:53.128
+!MESSAGE 18:29:52.985 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:57.217
+!MESSAGE 18:29:53.630 [pool-5-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:57.218
+!MESSAGE 18:29:53.661 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: end work on AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 2 0 2026-05-02 18:29:57.230
+!MESSAGE Javadoc unavailable. Failed to obtain it.
+!STACK 0
+java.lang.InterruptedException
+	at java.base/java.util.concurrent.CompletableFuture.reportGet(CompletableFuture.java:430)
+	at java.base/java.util.concurrent.CompletableFuture.get(CompletableFuture.java:2117)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.getHoverInfo2(LSJavaHoverProvider.java:66)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:29:57.720
+!MESSAGE 18:29:57.719 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:30:06.107
+!MESSAGE 18:29:57.750 [Reconciler-1] INFO  o.s.i.v.b.j.r.JdtReconciler - reconciling (JDT): file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java done in 31ms
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:30:06.241
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:30:06.244
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:30:06.246
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:30:06.246
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:30:06.247
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:30:06.247
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:30:06.255
+!MESSAGE 18:30:06.108 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:30:38.937
+!MESSAGE 18:30:06.773 [pool-3-thread-6] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:31:25.667
+!MESSAGE 18:31:25.664 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:31:33.414
+!MESSAGE 18:31:33.413 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:16.081
+!MESSAGE 18:32:16.079 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 7
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:18.202
+!MESSAGE 18:32:18.201 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 10
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:18.732
+!MESSAGE 18:32:18.730 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 12
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:19.390
+!MESSAGE 18:32:19.258 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - completion request arrived: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:19.391
+!MESSAGE 18:32:19.258 [pool-3-thread-7] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - Starting completion handling for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:19.392
+!MESSAGE 18:32:19.258 [pool-3-thread-7] INFO  o.s.i.v.c.l.c.CompositeCompletionEngine - languageId = LanguageId [xml]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:19.413
+!MESSAGE 18:32:19.412 [pool-3-thread-7] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:19.593
+!MESSAGE 18:32:19.570 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:19.952
+!MESSAGE 18:32:19.861 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - completion request arrived: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:19.975
+!MESSAGE 18:32:19.975 [pool-3-thread-7] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:20.461
+!MESSAGE 18:32:20.460 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:20.651
+!MESSAGE 18:32:20.651 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 19
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:20.887
+!MESSAGE 18:32:20.683 [pool-3-thread-7] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - Starting completion handling for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:21.060
+!MESSAGE 18:32:20.915 [pool-3-thread-7] INFO  o.s.i.v.c.l.c.CompositeCompletionEngine - languageId = LanguageId [xml]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:28.971
+!MESSAGE 18:32:28.970 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - doc save event: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:32:29.175
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:32:29.184
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:32:29.188
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:32:29.189
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:32:29.190
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:32:29.191
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:32:29.207
+!MESSAGE 18:32:29.009 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:33:54.161
+!MESSAGE 18:33:48.566 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:33:54.547
+!MESSAGE 18:33:54.302 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:33:55.052
+!MESSAGE 18:33:55.050 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:33:58.119
+!MESSAGE 18:33:55.068 [pool-5-thread-2] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:33:59.991
+!MESSAGE 18:33:59.990 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java]
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:34:00.136
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:34:00.143
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:34:00.144
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:34:00.145
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:34:00.145
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:34:00.146
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:34:00.158
+!MESSAGE 18:33:59.992 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.jdt.core.manipulation 4 10001 2026-05-02 18:34:24.260
+!MESSAGE Internal Error
+!STACK 1
+Java Model Exception: Error in Java Model (code 1009): Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+	at org.eclipse.jdt.internal.core.JavadocContents.getTypeDoc(JavadocContents.java:92)
+	at org.eclipse.jdt.internal.core.BinaryType.getAttachedJavadoc(BinaryType.java:1043)
+	at org.eclipse.jdt.core.manipulation.internal.javadoc.CoreJavadocAccess.getHTMLContent(CoreJavadocAccess.java:234)
+	at org.eclipse.jdt.internal.ui.text.javadoc.JavadocContentAccess2.getHTMLContent(JavadocContentAccess2.java:49)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo(JavadocHover.java:794)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.internalGetHoverInfo(JavadocHover.java:712)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo2(JavadocHover.java:704)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.lambda$0(LSJavaHoverProvider.java:64)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+!SUBENTRY 1 org.eclipse.jdt.core 4 1009 2026-05-02 18:34:24.260
+!MESSAGE Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+
+!ENTRY org.eclipse.jdt.core.manipulation 4 10001 2026-05-02 18:34:24.296
+!MESSAGE Internal Error
+!STACK 1
+Java Model Exception: Error in Java Model (code 1009): Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+	at org.eclipse.jdt.internal.core.JavadocContents.getTypeDoc(JavadocContents.java:92)
+	at org.eclipse.jdt.internal.core.BinaryType.getAttachedJavadoc(BinaryType.java:1043)
+	at org.eclipse.jdt.core.manipulation.internal.javadoc.CoreJavadocAccess.getHTMLContent(CoreJavadocAccess.java:234)
+	at org.eclipse.jdt.internal.ui.text.javadoc.JavadocContentAccess2.getHTMLContent(JavadocContentAccess2.java:49)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo(JavadocHover.java:794)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.internalGetHoverInfo(JavadocHover.java:712)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo2(JavadocHover.java:704)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+!SUBENTRY 1 org.eclipse.jdt.core 4 1009 2026-05-02 18:34:24.296
+!MESSAGE Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:34:32.813
+!MESSAGE 18:34:05.295 [pool-3-thread-7] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - hover computation done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:35:27.427
+!MESSAGE 18:35:22.934 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:35:30.526
+!MESSAGE 18:35:30.112 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:35:30.570
+!MESSAGE 18:35:30.569 [pool-5-thread-3] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Parsed successfully CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:35:31.810
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:35:31.814
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:35:31.815
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:35:31.816
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:35:31.816
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:35:31.817
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:35:31.828
+!MESSAGE 18:35:31.826 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/com/klef/fsad/exam/clientdemo.class, file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/hibernate.cfg.xml]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:35:45.602
+!MESSAGE 18:35:44.164 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:25.490
+!MESSAGE 18:36:08.613 [pool-3-thread-7] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - hover computation done in 0ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:27.155
+!MESSAGE 18:36:25.491 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 2ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:27.182
+!MESSAGE 18:36:27.181 [pool-3-thread-8] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - Starting completion handling for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:27.826
+!MESSAGE 18:36:27.437 [pool-3-thread-8] INFO  o.s.i.v.c.l.c.CompositeCompletionEngine - languageId = LanguageId [xml]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:28.140
+!MESSAGE 18:36:28.138 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - completion request arrived: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:28.473
+!MESSAGE 18:36:28.472 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:28.500
+!MESSAGE 18:36:28.499 [pool-3-thread-8] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:28.747
+!MESSAGE 18:36:28.746 [pool-3-thread-8] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:29.016
+!MESSAGE 18:36:28.991 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change message work done in 1ms
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:29.272
+!MESSAGE 18:36:29.272 [pool-3-thread-8] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:29.548
+!MESSAGE 18:36:29.547 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:29.575
+!MESSAGE 18:36:29.574 [pool-3-thread-8] INFO  o.s.i.v.c.l.c.VscodeCompletionEngineAdapter - completion handling - retrieve lastest snapshot for: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:54.189
+!MESSAGE 18:36:54.188 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:54.692
+!MESSAGE 18:36:54.691 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:55.699
+!MESSAGE 18:36:54.705 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: start work on AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:55.700
+!MESSAGE 18:36:55.699 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 54
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:56.213
+!MESSAGE 18:36:56.202 [pool-5-thread-4] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Started parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:56.609
+!MESSAGE 18:36:56.608 [pool-3-thread-8] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [didSave event]: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:56.621
+!MESSAGE 18:36:56.617 [Simple-Language-Server main thread] INFO  o.s.i.v.boot.app.SpringSymbolIndex - Update document [file changed]: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/transport.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:57.429
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:57.434
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:57.436
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:57.437
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:57.438
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:57.438
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:57.456
+!MESSAGE 18:36:57.455 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/com/klef/fsad/exam/transport.class]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:36:59.178
+!MESSAGE 18:36:57.984 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:59.288
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:59.294
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:59.296
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:59.297
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:59.297
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:36:59.298
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:05.312
+!MESSAGE 18:37:57.577 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.jdt.core.manipulation 4 10001 2026-05-02 18:38:05.343
+!MESSAGE Internal Error
+!STACK 1
+Java Model Exception: Error in Java Model (code 1009): Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+	at org.eclipse.jdt.internal.core.JavadocContents.getTypeDoc(JavadocContents.java:92)
+	at org.eclipse.jdt.internal.core.BinaryType.getAttachedJavadoc(BinaryType.java:1043)
+	at org.eclipse.jdt.core.manipulation.internal.javadoc.CoreJavadocAccess.getHTMLContent(CoreJavadocAccess.java:234)
+	at org.eclipse.jdt.internal.ui.text.javadoc.JavadocContentAccess2.getHTMLContent(JavadocContentAccess2.java:49)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo(JavadocHover.java:794)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.internalGetHoverInfo(JavadocHover.java:712)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo2(JavadocHover.java:704)
+	at org.eclipse.lsp4e.jdt.LSJavaHoverProvider.lambda$0(LSJavaHoverProvider.java:64)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1825)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1817)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+!SUBENTRY 1 org.eclipse.jdt.core 4 1009 2026-05-02 18:38:05.344
+!MESSAGE Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+
+!ENTRY org.eclipse.jdt.core.manipulation 4 10001 2026-05-02 18:38:05.371
+!MESSAGE Internal Error
+!STACK 1
+Java Model Exception: Error in Java Model (code 1009): Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+	at org.eclipse.jdt.internal.core.JavadocContents.getTypeDoc(JavadocContents.java:92)
+	at org.eclipse.jdt.internal.core.BinaryType.getAttachedJavadoc(BinaryType.java:1043)
+	at org.eclipse.jdt.core.manipulation.internal.javadoc.CoreJavadocAccess.getHTMLContent(CoreJavadocAccess.java:234)
+	at org.eclipse.jdt.internal.ui.text.javadoc.JavadocContentAccess2.getHTMLContent(JavadocContentAccess2.java:49)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo(JavadocHover.java:794)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.internalGetHoverInfo(JavadocHover.java:712)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavadocHover.getHoverInfo2(JavadocHover.java:704)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:165)
+	at org.eclipse.jdt.internal.ui.text.java.hover.BestMatchHover.getHoverInfo2(BestMatchHover.java:131)
+	at org.eclipse.jdt.internal.ui.text.java.hover.JavaEditorTextHoverProxy.getHoverInfo2(JavaEditorTextHoverProxy.java:89)
+	at org.eclipse.jface.text.TextViewerHoverManager$1.run(TextViewerHoverManager.java:155)
+!SUBENTRY 1 org.eclipse.jdt.core 4 1009 2026-05-02 18:38:05.371
+!MESSAGE Unknown javadoc format for Ticket {key=Lsun/security/krb5/internal/Ticket;} [in Ticket.class [in sun.security.krb5.internal [in <module:java.security.jgss>]]]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:05.616
+!MESSAGE 18:38:05.615 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:05.787
+!MESSAGE 18:38:05.786 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 32
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:06.008
+!MESSAGE 18:38:06.007 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:06.304
+!MESSAGE 18:38:06.303 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 34
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:07.029
+!MESSAGE 18:38:06.725 [pool-3-thread-7] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:07.058
+!MESSAGE 18:38:07.057 [pool-5-thread-5] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Finished parsing CU for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:07.238
+!MESSAGE 18:38:07.062 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:07.251
+!MESSAGE 18:38:07.250 [pool-14-thread-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - Invalidate AST for file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:07.535
+!MESSAGE 18:38:07.534 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - change arrived: 38
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:08.257
+!MESSAGE 18:38:08.227 [Reconciler-1] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:38:16.495
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:38:16.501
+!MESSAGE Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:38:16.504
+!MESSAGE Direct modification of compileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:38:16.504
+!MESSAGE Direct modification of compileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:38:16.505
+!MESSAGE Direct modification of testCompileSourceRoots through clear() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.m2e.logback.appender 2 0 2026-05-02 18:38:16.506
+!MESSAGE Direct modification of testCompileSourceRoots through add() is deprecated and will not work in Maven 4.0.0. Please use the add/remove methods instead. If you're using a plugin that causes this warning, please upgrade to the latest version and report an issue if the warning persists. To disable these warnings, set -Dmaven.project.sourceRoots.warningsDisabled=true on the command line, in the .mvn/maven.config file, or in project POM properties.
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:38:52.500
+!MESSAGE 18:38:16.520 [Simple-Language-Server main thread] INFO  o.s.i.v.c.l.u.SimpleWorkspaceService - file changed event: [file:///D:/2400033102_Endsemlab/HibernateHQLDemo/target/classes/com/klef/fsad/exam/clientdemo.class]
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:39:43.786
+!MESSAGE 18:39:43.785 [pool-3-thread-8] INFO  o.s.i.v.b.j.u.CompilationUnitCache - CU Cache: work item submitted for doc file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/java/com/klef/fsad/exam/clientdemo.java
+
+!ENTRY org.eclipse.lsp4e 4 0 2026-05-02 18:40:19.022
+!MESSAGE 18:40:19.022 [pool-14-thread-1] INFO  o.s.i.v.c.l.u.SimpleTextDocumentService - Closed: file:///D:/2400033102_Endsemlab/HibernateHQLDemo/src/main/resources/hibernate.cfg.xml
